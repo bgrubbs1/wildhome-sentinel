@@ -78,6 +78,17 @@ The same `List<Signal>` seam can accept indoor air quality, garden moisture, pow
 
 Public Java 26 source and build evidence: <https://github.com/bgrubbs1/wildhome-sentinel>
 
+Direct demo file: <https://github.com/bgrubbs1/wildhome-sentinel/blob/main/evidence/wildhome-sentinel-demo.mp4>
+
+## Final Bradley checklist
+
+1. Open the public repository and confirm Bradley is comfortable publishing the source, screenshots, and demo.
+2. Create or edit the Hackster project using this document as the story/instructions.
+3. Use `evidence/dashboard-live.png` as the cover image.
+4. Attach or link the 100-second demo and repository.
+5. Confirm the identity, employment, eligibility, IP, privacy/publicity, export, and tax-related representations personally.
+6. Click Hackster's final **Review and submit project** action before August 16 at 11:59 PM Pacific.
+
 - Complete source: `src/main/java/wildhome/WildHome.java`
 - Assertion harness: `src/test/java/wildhome/WildHomeTest.java`
 - Reproducible build/run scripts: `build.ps1`, `run.ps1`
